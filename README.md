@@ -11,6 +11,8 @@ Trained on a curated dataset of natural conversations, coding logic, and humor, 
 
 (!)Download **Python** (https://www.python.org/downloads/)
 
+(!)Download **Model(JASON)**, **AI interface** (https://www.python.org/downloads/)
+
 (!)Download model and model instailer from releases or **mirror** (https://github.com/WardendevSEC/Model-instailerV2).
 
 
