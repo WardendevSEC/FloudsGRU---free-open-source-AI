@@ -11,7 +11,7 @@ Trained on a curated dataset of natural conversations, coding logic, and humor, 
 
 (!)Download Python
 
-(!)Download model and model instailer from .
+(!)Download model and model instailer from relise or .
 
 Read .txt file from relises
 
