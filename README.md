@@ -10,5 +10,8 @@ Trained on a curated dataset of natural conversations, coding logic, and humor, 
 **How instail?**
 
 (!)Download Python
+-
 (!)Download model and model instailer from relises.
+-
 Read .txt file from relises
+-
