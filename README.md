@@ -6,4 +6,8 @@ FLOUDSAI 1.8 Omni-Plus is a lightweight, fully local character-level neural netw
 
 Trained on a curated dataset of natural conversations, coding logic, and humor, FLOUDSAI doesn't just predict text—it engages. Whether you need a quick joke, a gaming buddy, a coding tip, or just someone to chat with about synthwave music, this model delivers a unique "lampoviy" (cozy) vibe. It’s fast, efficient, and respects your privacy by keeping all data strictly on your machine. Perfect for developers, gamers, and anyone who loves tinkering with local AI tools.
 **
+
 **How instail?**
+(!)Download Python
+(!)Download model and model instailer from relises.
+Read .txt file from relises
