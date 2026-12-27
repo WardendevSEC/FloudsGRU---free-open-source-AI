@@ -11,7 +11,7 @@ Trained on a curated dataset of natural conversations, coding logic, and humor, 
 
 (!)Download Python
 
-(!)Download model and model instailer from relise or .
+(!)Download model and model instailer from releases or mirror --https://github.com/WardendevSEC/Model-instailerV2/releases/tag/1st_open_version--.
 
 Read .txt file from relises
 
